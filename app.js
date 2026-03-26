@@ -53,7 +53,7 @@ const NOTIFICATION_CONFIG = {
       timeline: "bg-yellow-500",
     },
   },
-  duration: 10,
+  duration: 3,
 };
 
 const createNotification = (type, title, message) => {
